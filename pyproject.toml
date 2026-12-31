@@ -1,0 +1,23 @@
+[project]
+name = "piso-1743-api"
+version = "1.0.0"
+description = "API por competência do salário mínimo de R$ 1.743 em 2027, com valor mensal, diário, hora por divisor e DAS do MEI, sempre com decreto e vigência."
+requires-python = ">=3.12"
+license = {text = "MIT"}
+
+[tool.coverage.run]
+source = ["src"]
+branch = true
+omit = ["src/desktop.py", "src/api.py", "src/cli.py", "src/analise.py"]
+
+[tool.coverage.report]
+fail_under = 80
+show_missing = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true

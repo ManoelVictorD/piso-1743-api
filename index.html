@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'">
 <title>Piso 1743 API · piso-1743-api</title>
 <meta name="description" content="API por competência do salário mínimo de R$ 1.743 em 2027, com valor mensal, diário, hora por divisor e DAS do MEI, sempre com decreto e vigência.">
 <link rel="stylesheet" href="assets/style.css">
@@ -25,7 +26,7 @@
 <section class="cartao" aria-label="Resultado">
  <h2>Resultado com fundamento</h2>
  <div id="resultado" class="resultado" aria-live="polite">
- <p>Preencha e calcule. O estado inicial já mostra um exemplo conferido.</p></div>
+ <p class="skeleton" aria-busy="true" role="status">Carregando o exemplo conferido da competência de janeiro/2027.</p></div>
 </section>
 <section class="cartao" aria-label="Método">
  <h2>Como a regra funciona</h2><p>Salário mínimo de R$ 1.743 vale da competência de janeiro/2027, dezembro segue em R$ 1.621 e a hora muda de divisor.</p>

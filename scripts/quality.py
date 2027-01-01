@@ -15,8 +15,8 @@ def main() -> int:
     problemas = []
     for caminho in RAIZ.rglob("*"):
         if caminho.is_file() and caminho.suffix in (".md", ".html", ".py", ".js"):
-            if "reports" in caminho.parts:
-                continue
+            if "reports" in caminho.parts or "vendor" in caminho.parts:
+                continue  # axe-core vendorizado nao e codigo do produto
             texto = caminho.read_text(encoding="utf-8", errors="ignore")
             if "\u2014" in texto:
                 problemas.append(f"travessão em {caminho.relative_to(RAIZ)}")

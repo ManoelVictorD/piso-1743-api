@@ -1,1 +1,9 @@
+# CODEOWNERS do Piso 1743 API (baseline A70): workflows e pastas de
+# agente sao superficie de seguranca e passam pelo dono.
 * @ManoelVictorD
+/.github/workflows/ @ManoelVictorD
+/.github/CODEOWNERS @ManoelVictorD
+/.claude/ @ManoelVictorD
+/.gemini/ @ManoelVictorD
+/.cursor/ @ManoelVictorD
+/.vscode/ @ManoelVictorD

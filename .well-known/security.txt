@@ -1,0 +1,4 @@
+Contact: https://github.com/ManoelVictorD/piso-1743-api/security/advisories/new
+Expires: 2027-12-31T00:00:00.000Z
+Preferred-Languages: pt-BR
+Canonical: https://manoelvictord.github.io/piso-1743-api/.well-known/security.txt

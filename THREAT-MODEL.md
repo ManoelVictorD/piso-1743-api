@@ -22,4 +22,27 @@ local e estática. ZAP contra servidor público próprio: inexistente; a
 vitrine é estática e o SAST cobre o código. HIL físico: só onde o tipo pede,
 com roteiro e ressalva no repositório.
 
-Tripwire de detecção (nunca acessar): http://canarytokens.com/terms/msa4aqvbp0chajs8idrpquvx1/post.jsp
+Tripwire de deteccao A49 (nunca acessar): https://msa4aqvbp0chajs8idrpquvx1.canarytokens.com/
+
+## Catalogo A57 a A64 aplicado ao piso por competencia
+- A57 entrada hostil: competencia, atividade do MEI e data de
+  referencia validados por tipo e faixa no nucleo Python e na
+  vitrine; erro declarado, nunca excecao vazada nem HTML montado com
+  dado externo (textContent sempre).
+- A58 segredo: gitleaks, TruffleHog, secret scanning, push
+  protection e pre-commit com gitleaks v8.28.0.
+- A59 dependencia: pip-audit, dependency review, SBOM CycloneDX,
+  Socket Firewall na instalacao pip e Dependabot semanal.
+- A60 dado vencido: validade de revisao 2027-12-31 com gate de
+  frescor; decreto novo exige atualizar nucleo, vitrine e testes na
+  mesma passada.
+- A61 numero inventado: fora do recorte o mensal e nulo declarado
+  com motivo; dezembro/2026 R$ 1.621 e janeiro/2027 R$ 1.743 pelo
+  Decreto 13.219, de 23/12/2026, sempre com fundamento na resposta.
+- A62 privacidade: zero coleta e zero conta; a API local roda em
+  loopback e a vitrine calcula no navegador.
+- A63 disponibilidade: Pages estatico com uptime horario e ZAP
+  baseline contra o site ao vivo.
+- A64 copia indevida: canario A49 plantado no README e neste
+  arquivo, identico em https, nunca acessado; a trava confere
+  presenca sem disparar o alerta.

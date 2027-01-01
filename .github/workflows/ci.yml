@@ -52,12 +52,19 @@ jobs:
         run: pip install playwright==1.66.0 && python -m playwright install --with-deps chromium
       - name: QA visual, acessibilidade e console
         run: python scripts/qa_visual.py
+      - name: Axe sem critical/serious (axe_check)
+        run: python scripts/axe_check.py
+      - name: Regressao visual com baseline (visual_regression)
+        run: python scripts/visual_regression.py
       - name: Guardar capturas
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: qa-visual
-          path: reports/qa-visual
+          path: |
+            reports/qa-visual
+            reports/visual
+            reports/axe
           if-no-files-found: ignore
   dependencias:
     name: dependencias

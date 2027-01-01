@@ -50,3 +50,14 @@ th{cursor:pointer}tbody tr{cursor:pointer}tbody tr:hover{background:var(--linha)
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 .cartao{border-radius:0;box-shadow:6px 6px 0 var(--linha)} .topo{border-bottom:4px double var(--accent)} code{font-family:monospace}
 body{font-size:17px} .cartao{padding:1.34rem} .grade{gap:1.32rem;padding-top:1.04rem} h1{font-size:clamp(1.98rem,6vw,3.42rem)} .topo{padding-top:1.86rem}
+
+.skeleton{min-height:6rem}
+@media (forced-colors:active){
+  body{background:Canvas;color:CanvasText}
+  .cartao{border:2px solid CanvasText;box-shadow:none}
+  button.acao{background:ButtonFace;color:ButtonText;border:2px solid ButtonText;forced-color-adjust:none}
+  a{color:LinkText}
+  :focus-visible{outline:3px solid Highlight;outline-offset:2px}
+  .selo-tipo{border-color:CanvasText;color:CanvasText}
+  input,select{background:Canvas;color:CanvasText;border:2px solid CanvasText}
+}

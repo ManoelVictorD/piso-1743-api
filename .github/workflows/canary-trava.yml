@@ -14,3 +14,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Canário presente e idêntico, sem acessar a URL
         run: python scripts/canary_check.py
+
+- name: Padrao https do canario nos dois arquivos, sem acessar
+        run: |
+          grep -Eq 'https://[a-z0-9]+\.canarytokens\.com/' README.md
+          grep -Eq 'https://[a-z0-9]+\.canarytokens\.com/' THREAT-MODEL.md

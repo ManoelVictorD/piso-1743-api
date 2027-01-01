@@ -23,7 +23,9 @@ function mostrar(r) {
   caixa.replaceChildren();
   if (r.erro) {
     const p = document.createElement("p");
-    p.className = "erro"; p.textContent = r.erro; caixa.append(p); return;
+    p.className = "erro"; p.setAttribute("role", "alert");
+    p.textContent = r.erro + " Corrija a competência para AAAA-MM e calcule de novo; nada foi enviado.";
+    caixa.append(p); return;
   }
   const h = document.createElement("h3"); h.textContent = r.titulo;
   const selo = document.createElement("p"); selo.className = "selo-tipo";

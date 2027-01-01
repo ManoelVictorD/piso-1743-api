@@ -3,7 +3,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "src"))
-from piso_api import avaliar  # noqa: E402
+from piso_api import avaliar
 
 
 class TestEstadosUi(unittest.TestCase):

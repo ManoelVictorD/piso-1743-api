@@ -61,3 +61,8 @@ body{font-size:17px} .cartao{padding:1.34rem} .grade{gap:1.32rem;padding-top:1.0
   .selo-tipo{border-color:CanvasText;color:CanvasText}
   input,select{background:Canvas;color:CanvasText;border:2px solid CanvasText}
 }
+
+/* Overflow w320 2027-01-01: exemplo de chamada em <pre> sem rolagem
+   estourava o cartao; pre rola por dentro e cartao nao impoe minimo. */
+.cartao{min-width:0}
+pre{overflow-x:auto;max-width:100%;padding-bottom:.4rem}
